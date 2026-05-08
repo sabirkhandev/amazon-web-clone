@@ -285,7 +285,7 @@ margin-top: 9px;
 }
 
 .hero-section{
-    background-image: url("hero_image.jpg");
+    background-image: url("assets/hero_image.jpg");
     background-size: cover;
     background-position: center;
     height: 100%;
